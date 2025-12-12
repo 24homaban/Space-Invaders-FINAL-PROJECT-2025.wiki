@@ -1,1 +1,1 @@
-This is JD and Brandt's implimentation of Space Invaders on the DE1-SoC.
+This is JD and Brandt's implementation of Space Invaders on a Field Programmable Gate Array (FPGA). We have used the Terasic DE1-SoC for our project.
