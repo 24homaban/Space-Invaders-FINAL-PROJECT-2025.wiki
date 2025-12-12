@@ -1,0 +1,3 @@
+We could’ve used random numbers to shoot from the enemies toward the player. We could have better implemented start screen, wave clear and game over, by writing words instead of simply using colors. We did not add the shield mechanisms or the mothership, so we could do that. These would make it closer to the actual Space Invaders. 
+
+The way the modules work together could be improved. The way certain signals work made it hard to expand certain parts of the game and made redesigning and reworking a lot harder than it should have been.
