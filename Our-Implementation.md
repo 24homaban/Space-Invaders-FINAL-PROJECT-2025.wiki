@@ -1,0 +1,1 @@
+Our version of Space Invaders consisted of square and rectangular shapes for the enemies and the player. The game acts similarly to the original Space Invaders as the player shoots a laser towards the enemy horde. We assigned three different point values to the enemies with a score readout on the seven segment hex displays of the FPGA.
