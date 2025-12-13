@@ -8,7 +8,7 @@ The enemy_grid.v module manages the generation, movement, and status of the enti
 ***
 ### player.v      
 The player module handles all functionality related to the movement, firing, and on-screen rendering of the user-controlled ship. It maintains internal registers that store the "ship’s" position, bullet coordinates, and bullet movement timing. A small state machine governs the shooting process, allowing bullets to be spawned, travel upward, and reset when they collide or leave the screen. Player movement is controlled through KEY inputs, with a configurable delay used to regulate movement speed. The bullet speed has the ability to increase tremendously for testing purposes. This is done by flipping SW[9]. This is implemented on lines 100 - 108 and 123 - 126. The color of the player and the bullet are decided in lines 145 - 151.
-The bullet FSM (Lines 46-66 & 100-113) was adapted from https://github.com/aaronshappell/DE1SpaceInvaders
+The bullet FSM (Lines 46-66 & 100-113) was adapted from GitHub user, aaronshappell's DE1SpaceInvaders project.
 
 ***
 ### five_decimal_vals.v      
