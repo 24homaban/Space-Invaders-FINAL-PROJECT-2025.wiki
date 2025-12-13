@@ -1,4 +1,4 @@
-# Below are six linked YouTube videos of various aspects of our project.
+# Below are six linked YouTube videos of various aspects of our project.     
 
 [DEMONSTRATION VIDEO 1](https://youtube.com/shorts/P3QqiPFUnkA)     
 
