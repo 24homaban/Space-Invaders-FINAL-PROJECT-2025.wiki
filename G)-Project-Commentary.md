@@ -1,0 +1,3 @@
+For our initial project proposal, we laid out our project idea, history of the game, available hardware and its specifications, gameplay mechanics, as well as how we believed we could implement everything into a functional program. Comments from our professor, Dr. Peter Jamieson, included defining a project timeline and more detailed description of the modules we plan to use.
+
+During our final demonstration of the Space Invaders program, Dr. Jamieson had some basic gameplay questions as well as advice on how best to explain our Verilog code in report form. He was pleased that we were able to properly execute the “horde size” logic in our program, a commonly looked over detail.
