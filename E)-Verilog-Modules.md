@@ -11,8 +11,12 @@ The player module handles all functionality related to the movement, firing, and
 The bullet FSM (Lines 46-66 & 100-113) was adapted from GitHub user, aaronshappell's DE1SpaceInvaders project.
 
 ***
+### seven_segment.v    
+This module simply takes the number its given and displays it onto the corresponding seven segment hex display.     
+
+***
 ### five_decimal_vals.v      
-The five_decimal_vals module performs the conversion of the binary score value produced by the game logic into six individual decimal digits suitable for output on the DE1-SoC’s 7-segment displays. Inside the module, the 20-bit input value is decomposed into the ones, tens, hundreds, thousands, ten-thousands, and hundred-thousands places using a series of division and modulus operations. These extracted 4-bit digits are generated combinationally and then passed into six instances of the seven_segment decoder module.
+The five_decimal_vals module performs the conversion of the binary score value produced by the game logic into six individual decimal digits suitable for output on the DE1-SoC’s seven segment hex displays. Inside the module, the 20-bit input value is decomposed into the ones, tens, hundreds, thousands, ten-thousands, and hundred-thousands places using a series of division and modulus operations. These extracted 4-bit digits are generated combinationally and then passed into six instances of the seven_segment decoder module.
 
 ***
 ### vga_driver.v      
