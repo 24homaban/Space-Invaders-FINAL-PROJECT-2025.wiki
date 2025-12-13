@@ -1,3 +1,3 @@
-This is JD and Brandt's implementation of Space Invaders on a Field Programmable Gate Array (FPGA). We have used the Terasic DE1-SoC for our project.
+This program is an implementation of Space Invaders (1978, Taito Corporation) built on a Field Programmable Gate Array (FPGA) by Brandt H. and Jeffrey S. We have used the Terasic DE1-SoC throughout the entire project. Software used was Intel Quartus Prime "Lite Edition" Version 23.1. Note that current versions of Quartus are owned and licensed by Altera Corporation independently.
 
 Branch v.1.0.9 is the working final code.
