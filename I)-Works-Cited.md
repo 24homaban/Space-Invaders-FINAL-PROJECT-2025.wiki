@@ -1,13 +1,13 @@
-Aaronshappell. “DE1SpaceInvaders.” GitHub, github.com/aaronshappell/DE1SpaceInvaders.     
+Aaronshappell. “DE1SpaceInvaders.” _GitHub_, www.github.com/aaronshappell/DE1SpaceInvaders.     
 
-ClassicGaming.cc. “Space Invaders: Resources, Images and Material from the Classic Arcade Game.” Space Invaders | Resources, Images and Material from the Classic Arcade Game, www.classicgaming.cc/classics/space-invaders/. Accessed 23 Oct. 2025.   
-  
-“DE1-SoC Development and Education Kit.” Terasic, www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836. Accessed 25 Oct. 2025.      
+ClassicGaming.cc. “Space Invaders: Resources, Images and Material from the Classic Arcade Game.” _Space Invaders | Resources, Images and Material from the Classic Arcade Game_, www.classicgaming.cc/classics/space-invaders/.     
 
-gaem-mu. “verilogRunner Wiki Home.” GitHub, 10 Dec. 2019, github.com/gaem-mu/verilogRunner/wiki.      
+“DE1-SoC Development and Education Kit.” _Terasic_, www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=836.          
 
-Jamieson, Peter. Dr. Peter A. Jamieson Personal Webpage, drpeterjamieson.com/.     
+gaem-mu. “verilogRunner Wiki Home.” _GitHub_, 10 Dec. 2019, www.github.com/gaem-mu/verilogRunner/wiki.      
 
-“Space Invaders.” Space Invaders, spaceinvaders.square-enix-games.com/. Accessed 25 Oct. 2025.     
+Jamieson, Peter. _Dr. Peter A. Jamieson Personal Webpage_, www.drpeterjamieson.com/.     
 
-“Space Invaders.” Wikipedia, Wikimedia Foundation, en.wikipedia.org/wiki/Space_Invaders. Accessed 25 Oct. 2025.     
+“Space Invaders.” _Space Invaders_, www.spaceinvaders.square-enix-games.com/.     
+
+“Space Invaders.” _Wikipedia_, Wikimedia Foundation, www.en.wikipedia.org/wiki/Space_Invaders.     
