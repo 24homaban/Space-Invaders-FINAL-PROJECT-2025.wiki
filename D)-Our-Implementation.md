@@ -13,3 +13,6 @@ Our version of Space Invaders consisted of square and rectangular shapes for the
     * 3.5mm audio output connector  
 * **VGA capable monitor**  
 * **Headphones or external speaker**  
+
+<img width="975" height="664" alt="image" src="https://github.com/user-attachments/assets/cde695dc-8e18-479a-9b46-7bd589457fc1" />
+
